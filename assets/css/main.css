@@ -4,6 +4,9 @@
    ========================================================================== */
 
 @font-face { font-family: "TAS Hand"; src: url("/assets/fonts/hero.woff") format("woff"); font-display: swap; }
+/* Zen Maru Gothic（SIL OFL 1.1）— Hero のサブコピー用に使う文字だけを収録 */
+@font-face { font-family: "TAS Round"; src: url("/assets/fonts/zenmaru-bold.woff") format("woff"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "TAS Round"; src: url("/assets/fonts/zenmaru-medium.woff") format("woff"); font-weight: 500; font-display: swap; }
 
 :root {
   /* color */
@@ -140,10 +143,10 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .hero__title .line--hang { margin-left: -.5em; }
 .hero__route { position: absolute; left: -2%; right: -4%; bottom: -.1em; width: 106%; height: .3em; fill: none; stroke: var(--route); stroke-width: 2.2; stroke-dasharray: 7 7; overflow: visible; vector-effect: non-scaling-stroke; }
 .hero__route path { vector-effect: non-scaling-stroke; }
-.hero__lead { margin-top: clamp(26px, 4.2vh, 44px); font-size: clamp(17px, 1.45vw, 21px); font-weight: 600; line-height: 1.7; letter-spacing: .06em; }
+.hero__lead { margin-top: clamp(26px, 4.2vh, 44px); font-family: "TAS Round", var(--font-ja); font-size: clamp(17px, 1.45vw, 21px); font-weight: 700; line-height: 1.7; letter-spacing: .06em; }
 .hero__lead span { display: block; }
-html[lang="en"] .hero__lead { font-family: var(--font-en); font-weight: 500; letter-spacing: -.005em; line-height: 1.4; font-size: clamp(18px, 1.5vw, 22px); }
-.hero__sub { margin-top: 14px; font-size: clamp(14px, 1.05vw, 15.5px); line-height: 2; letter-spacing: .04em; max-width: 30em; word-break: auto-phrase; color: var(--ink); }
+html[lang="en"] .hero__lead { font-family: "TAS Round", var(--font-en); font-weight: 700; letter-spacing: -.005em; line-height: 1.4; font-size: clamp(18px, 1.5vw, 22px); }
+.hero__sub { margin-top: 14px; font-family: "TAS Round", var(--font-ja); font-weight: 500; font-size: clamp(14px, 1.05vw, 15.5px); line-height: 2; letter-spacing: .04em; max-width: 30em; word-break: auto-phrase; color: var(--ink); }
 html[lang="en"] .hero__sub { letter-spacing: 0; max-width: 30em; font-size: clamp(15px, 1.1vw, 16.5px); line-height: 1.65; }
 .hero__role { margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--line); max-width: 36em; word-break: auto-phrase; font-size: 12.5px; line-height: 1.7; color: var(--muted); letter-spacing: .04em; }
 html[lang="en"] .hero__role { letter-spacing: 0; }
